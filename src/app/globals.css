@@ -1,26 +1,86 @@
 @import "tailwindcss";
 
+/*
+  Lumina — tema warna
+  putih (surface) · hijau (brand/CTA) · biru tua (teks/serius) · biru muda (aksen)
+*/
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --surface: #ffffff;
+  --surface-muted: #f4f8f6; /* putih kehijauan sangat lembut untuk panel */
+  --surface-soft: #eef4fb; /* biru muda lembut */
+
+  --brand-green: #15a06b; /* hijau utama */
+  --brand-green-strong: #0f8a5b;
+  --brand-green-soft: #e3f5ee;
+
+  --blue-dark: #0f2c4d; /* biru tua: heading & teks serius */
+  --blue-mid: #1f5fa8;
+  --blue-light: #4fa3e3; /* biru muda: aksen */
+  --blue-soft: #e7f1fb;
+
+  --ink: #0f2c4d;
+  --ink-soft: #4b5a6b;
+  --border: #e2e8f0;
+  --ring: #15a06b;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-surface-soft: var(--surface-soft);
+
+  --color-brand: var(--brand-green);
+  --color-brand-strong: var(--brand-green-strong);
+  --color-brand-soft: var(--brand-green-soft);
+
+  --color-blue-dark: var(--blue-dark);
+  --color-blue-mid: var(--blue-mid);
+  --color-blue-light: var(--blue-light);
+  --color-blue-soft: var(--blue-soft);
+
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-border: var(--border);
+
+  --color-background: var(--surface);
+  --color-foreground: var(--ink);
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  --radius-card: 1rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  border-color: var(--border);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar halus */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd8e6;
+  border-radius: 9999px;
+  border: 2px solid var(--surface);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #aebfd2;
+}
+
+/* Animasi typing dots */
+@keyframes lumina-bounce {
+  0%, 80%, 100% { transform: translateY(0); opacity: 0.4; }
+  40% { transform: translateY(-4px); opacity: 1; }
+}
+.lumina-dot {
+  animation: lumina-bounce 1.2s infinite ease-in-out both;
 }
