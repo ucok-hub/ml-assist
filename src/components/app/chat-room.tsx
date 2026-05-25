@@ -111,7 +111,7 @@ export function ChatRoom({ user }: { user: SessionUser }) {
             <Sparkles className="h-5 w-5" />
           </span>
           <div>
-            <p className="font-semibold text-blue-dark">Lumina</p>
+            <p className="font-semibold text-blue-dark">ML Assist</p>
             <p className="text-xs text-ink-soft">Asisten regulasi &amp; penawaran</p>
           </div>
         </div>
@@ -160,7 +160,7 @@ export function ChatRoom({ user }: { user: SessionUser }) {
             </>
           ) : (
             <p className="text-center text-xs text-ink-soft/70">
-              Lumina sedang menyusun jawaban…
+              ML Assist sedang menyusun jawaban…
             </p>
           )}
         </div>

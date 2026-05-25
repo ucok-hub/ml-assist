@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Lumina — CS Copilot untuk Medialab",
+  title: "ML Assist — CS Copilot untuk Medialab",
   description:
     "Asisten AI untuk tim Customer Service: cari regulasi/SOP dalam detik dan buat penawaran dalam satu klik.",
 };

@@ -38,7 +38,7 @@ export const SCRIPT: Record<string, ScriptNode> = {
   root: {
     id: "root",
     bot: [
-      "Halo! Saya **Lumina**, asisten internal tim CS Medialab. 👋",
+      "Halo! Saya **ML Assist**, asisten internal tim CS Medialab. 👋",
       "Saya bisa bantu dua hal: **mencari regulasi/SOP** yang berlaku, dan **menyusun penawaran** untuk calon klien. Mau mulai dari mana?",
     ],
     chips: [

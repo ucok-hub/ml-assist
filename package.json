@@ -1,8 +1,8 @@
 {
-  "name": "lumina-cs-copilot",
+  "name": "ml-assist",
   "version": "0.1.0",
   "private": true,
-  "description": "Lumina — CS Copilot untuk Medialab. MVP asisten regulasi & generator penawaran.",
+  "description": "ML Assist — CS Copilot untuk Medialab. MVP asisten regulasi & generator penawaran.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

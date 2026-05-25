@@ -111,7 +111,7 @@ export function OfferPDF({ offer }: { offer: Offer }) {
   return (
     <Document
       title={`Penawaran ${offer.number}`}
-      author="Lumina — Medialab"
+      author="ML Assist — Medialab"
     >
       <Page size="A4" style={styles.page}>
         <View style={styles.headerRow}>
@@ -182,7 +182,7 @@ export function OfferPDF({ offer }: { offer: Offer }) {
 
         <View style={styles.footer}>
           <Text style={styles.footerText}>
-            Dokumen ini dibuat otomatis oleh Lumina · CS Copilot Medialab
+            Dokumen ini dibuat otomatis oleh ML Assist · CS Copilot Medialab
           </Text>
           <Text style={styles.footerText}>Prototipe MVP — contoh penawaran</Text>
         </View>

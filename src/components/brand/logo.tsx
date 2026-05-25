@@ -1,6 +1,6 @@
 import { cn } from "@/lib/utils";
 
-/** Logo Lumina: mark "sparkle/leaf" hijau + biru tua, wordmark biru tua. */
+/** Logo ML Assist: mark "sparkle/leaf" hijau + biru tua, wordmark biru tua. */
 export function Logo({
   className,
   showWordmark = true,
@@ -21,7 +21,7 @@ export function Logo({
       </span>
       {showWordmark && (
         <span className="text-lg font-semibold tracking-tight text-blue-dark">
-          Lumina
+          <span className="text-brand-strong">ML</span> Assist
         </span>
       )}
     </span>

@@ -12,7 +12,7 @@ export function SiteFooter() {
           </p>
         </div>
         <div className="text-sm text-ink-soft">
-          <p>© 2026 Lumina · Prototipe internal (MVP)</p>
+          <p>© 2026 ML Assist · Prototipe internal (MVP)</p>
           <p className="mt-1">Dibuat untuk Medialab — demo, bukan produk final.</p>
         </div>
       </div>

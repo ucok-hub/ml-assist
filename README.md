@@ -1,9 +1,9 @@
-# Lumina — CS Copilot untuk Medialab
+# ML Assist — CS Copilot untuk Medialab
 
 > **Tanya regulasi dalam hitungan detik. Buat penawaran dalam satu klik.**
 
 Prototipe (MVP) asisten internal untuk **Departemen Customer Service Medialab**.
-Staf CS tak perlu menghafal seluruh regulasi/SOP — cukup bertanya. Lumina juga
+Staf CS tak perlu menghafal seluruh regulasi/SOP — cukup bertanya. ML Assist juga
 menyusun **penawaran (quotation)** lengkap dan menghasilkan **PDF ber-branding**.
 
 > ⚠️ **Status: MVP / mockup.** Respons "AI" masih **disimulasikan** (scripted), bukan

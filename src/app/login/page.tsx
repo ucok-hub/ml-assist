@@ -32,7 +32,9 @@ export default async function LoginPage() {
                 <circle cx="18.5" cy="18.5" r="2.2" fill="#4fa3e3" />
               </svg>
             </span>
-            <span className="text-lg font-semibold tracking-tight">Lumina</span>
+            <span className="text-lg font-semibold tracking-tight">
+              <span className="text-brand">ML</span> Assist
+            </span>
           </span>
         </Link>
 
@@ -66,7 +68,7 @@ export default async function LoginPage() {
           </div>
 
           <h1 className="text-2xl font-bold tracking-tight text-blue-dark">
-            Masuk ke Lumina
+            Masuk ke ML Assist
           </h1>
           <p className="mt-1 text-sm text-ink-soft">
             Gunakan akun demo, atau kredensial Anda.

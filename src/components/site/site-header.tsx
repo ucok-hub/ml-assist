@@ -6,7 +6,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border/70 bg-white/80 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
-        <Link href="/" aria-label="Lumina — beranda">
+        <Link href="/" aria-label="ML Assist — beranda">
           <Logo />
         </Link>
         <nav className="hidden items-center gap-7 text-sm text-ink-soft md:flex">

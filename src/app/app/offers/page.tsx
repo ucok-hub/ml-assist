@@ -14,7 +14,7 @@ export default async function OffersPage() {
     <div className="flex h-full flex-col">
       <PageHeader
         title="Penawaran"
-        subtitle="Penawaran yang pernah disusun melalui Lumina. Unduh ulang sebagai PDF kapan saja."
+        subtitle="Penawaran yang pernah disusun melalui ML Assist. Unduh ulang sebagai PDF kapan saja."
       />
       <div className="flex-1 overflow-y-auto p-6">
         {offers.length === 0 ? (

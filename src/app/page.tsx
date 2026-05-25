@@ -18,12 +18,12 @@ const features = [
   {
     icon: BookOpenCheck,
     title: "Cari Regulasi & SOP",
-    desc: "Staf tak perlu hafal semua aturan. Tanya, dan Lumina menjawab lengkap dengan rujukan pasal/SOP-nya.",
+    desc: "Staf tak perlu hafal semua aturan. Tanya, dan ML Assist menjawab lengkap dengan rujukan pasal/SOP-nya.",
   },
   {
     icon: FileText,
     title: "Generate Penawaran",
-    desc: "Pilih layanan, Lumina menyusun rincian + harga rapi dan menghasilkan PDF ber-branding siap kirim.",
+    desc: "Pilih layanan, ML Assist menyusun rincian + harga rapi dan menghasilkan PDF ber-branding siap kirim.",
   },
   {
     icon: ShieldCheck,
@@ -45,7 +45,7 @@ const steps = [
   },
   {
     n: "02",
-    title: "Lumina menjawab / menyusun",
+    title: "ML Assist menjawab / menyusun",
     desc: "Jawaban regulasi disertai rujukan; penawaran muncul sebagai kartu terstruktur.",
   },
   {
@@ -79,7 +79,7 @@ export default function Home() {
               <span className="text-brand">semua regulasi</span>.
             </h1>
             <p className="mt-5 max-w-md text-lg text-ink-soft">
-              Lumina menjawab pertanyaan regulasi/SOP dalam hitungan detik dan
+              ML Assist menjawab pertanyaan regulasi/SOP dalam hitungan detik dan
               membuat penawaran ber-PDF dalam satu klik — agar layanan Medialab
               lebih cepat, konsisten, dan patuh aturan.
             </p>
@@ -131,7 +131,7 @@ export default function Home() {
           </h2>
           <p className="mt-3 text-ink-soft">
             Menghafal regulasi dan menyusun penawaran manual itu lambat dan rawan
-            salah. Lumina menanganinya untuk Anda.
+            salah. ML Assist menanganinya untuk Anda.
           </p>
         </div>
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
