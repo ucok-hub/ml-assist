@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(git --version)",
+      "Bash(npx --yes create-next-app@latest . --ts --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack --yes)",
+      "Bash(mv OUTLINE.md ../OUTLINE.md.tmp && echo \"moved\" && ls -a)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\SEDOTANBEKAS\\Documents\\PENTING\\MEDIALAB"
+    ]
+  }
+}
