@@ -21,8 +21,12 @@ export default async function DashboardPage() {
     (sum, o) => sum + computeTotals(o.lines, o.taxRate).total,
     0,
   );
-  const regulasiCount = SEED_SESSIONS.filter((s) => s.track === "regulasi").length;
-  const penawaranCount = SEED_SESSIONS.filter((s) => s.track === "penawaran").length;
+  const regulasiCount = SEED_SESSIONS.filter(
+    (s) => s.track === "regulasi",
+  ).length;
+  const penawaranCount = SEED_SESSIONS.filter(
+    (s) => s.track === "penawaran",
+  ).length;
 
   const topTopics = [
     { label: "Kebijakan refund", count: 4 },
@@ -60,7 +64,7 @@ export default async function DashboardPage() {
           />
           <Metric
             icon={Wallet}
-            label="Nilai Penawaran"
+            label="Nilai Penawaran (Total)"
             value={formatIDR(totalValue)}
             tone="green"
           />
